@@ -320,7 +320,7 @@ export default {
   'prices.event3': 'Een toernooipagina',
   'prices.event4': 'Uitslagen naar elke ploeg',
   'prices.trial': 'Eerst proberen',
-  'prices.trialText': 'Elke nieuwe groep krijgt 30 dagen Groep, en elke speler erin 30 dagen Plus. Geen kaart nodig. Na 30 dagen ben je terug op Gratis, en je houdt alles.',
+  'prices.trialText': "Iedereen krijgt <b data-offer=\"months\">3 maanden</b> Plus gratis, en een nieuwe groep <b data-offer=\"months\">3 maanden</b> Groep voor tot <b data-offer=\"places\">5 spelers</b>. Eén keer per e-mailadres, geen kaart nodig. Daarna ben je terug op Gratis, en je houdt alles.",
   'prices.own': 'Jouw statistieken, jouw Plus',
   'prices.ownText': 'Een groep of club betaalt voor de hulp bij de avonden van de groep. Je eigen statistieken door de tijd horen bij je eigen Plus.',
   'prices.keep': 'Er verdwijnt niets',
@@ -332,4 +332,6 @@ export default {
   'prices.noAds': 'Geen reclame, geen verkoop van gegevens',
   'prices.noAdsText': 'SK00R leeft van de abonnementen hierboven, en van niets anders.',
   'prices.large': 'Een grote club, meerdere zalen of een federatie? Prijs op aanvraag.',
+  'js.offer.months': { one: "{n} maand", other: "{n} maanden" },
+  'js.offer.places': { one: "{n} speler", other: "{n} spelers" },
 };

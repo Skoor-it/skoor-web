@@ -322,7 +322,7 @@ export default {
   'prices.event3': 'A tournament page',
   'prices.event4': 'Results to every team',
   'prices.trial': 'Try it first',
-  'prices.trialText': 'Every new group gets 30 days of Group, and every player in it 30 days of Plus. No card needed. After 30 days you’re back on Free, and you keep everything.',
+  'prices.trialText': "Everyone gets <b data-offer=\"months\">3 months</b> of Plus for free, and a new group <b data-offer=\"months\">3 months</b> of Group for up to <b data-offer=\"places\">5 players</b>. Once per e-mail address, no card needed. After that you’re back on Free, and you keep everything.",
   'prices.own': 'Your statistics, your Plus',
   'prices.ownText': 'A group or club pays for the group’s tools. Your own statistics over time come with your own Plus.',
   'prices.keep': 'Nothing disappears',
@@ -334,4 +334,6 @@ export default {
   'prices.noAds': 'No adverts, no selling data',
   'prices.noAdsText': 'SK00R lives from the plans above, and from nothing else.',
   'prices.large': 'A large club, several venues or a federation? Prices on request.',
+  'js.offer.months': { one: "{n} month", other: "{n} months" },
+  'js.offer.places': { one: "{n} player", other: "{n} players" },
 };

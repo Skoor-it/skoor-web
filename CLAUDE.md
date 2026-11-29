@@ -11,6 +11,10 @@ UK English, every text in English **and** Dutch, buttons never hidden (disabled,
 house colours, and the design board first: a page changes on its board (58–64) before it changes
 here. See README.md for where everything is.
 
+**One temporary branch per task** (as in the main repository's CLAUDE.md): commit on
+`task/<short-name>`, and merge into `main` with one push only when the task is finished and
+checked, then delete the branch. A push to `main` publishes the site and starts runs.
+
 Checks before saying something works: `npm run build`, `npm test` (report the count), and
 screenshots of the changed page on a phone (390 wide) and a computer (1440 wide), English and
 Dutch. No model names anywhere in the repository.
